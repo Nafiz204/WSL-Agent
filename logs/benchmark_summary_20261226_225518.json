@@ -1,0 +1,29 @@
+[
+  {
+    "trace": "trace1_baseline_breast_cancer",
+    "completed": false,
+    "steps": 8,
+    "recoveries": 1,
+    "total_llm_latency_sec": 58.264,
+    "avg_step_latency_sec": 7.283,
+    "total_tokens": 682
+  },
+  {
+    "trace": "trace2_self_healing_recovery",
+    "completed": true,
+    "steps": 6,
+    "recoveries": 2,
+    "total_llm_latency_sec": 52.076,
+    "avg_step_latency_sec": 8.679,
+    "total_tokens": 712
+  },
+  {
+    "trace": "trace3_benchmark_3algos_2datasets",
+    "completed": true,
+    "steps": 7,
+    "recoveries": 0,
+    "total_llm_latency_sec": 56.559,
+    "avg_step_latency_sec": 8.08,
+    "total_tokens": 805
+  }
+]

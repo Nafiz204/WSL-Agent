@@ -1,0 +1,9 @@
+# Install CPU-only PyTorch first on WSL2 machines without NVIDIA GPU:
+# pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
+torch>=2.1.0
+torchvision>=0.16.0
+scikit-learn>=1.3.0
+pandas>=2.0.0
+numpy>=1.24.0
+requests>=2.31.0
+pydantic>=2.0.0
